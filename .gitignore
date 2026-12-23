@@ -1,0 +1,10 @@
+node_modules/
+coverage/
+*.log
+.env
+
+# Vaults and the files written next to them
+.totp-vault/
+vault.json
+vault.json.lock
+vault.json.*.tmp
