@@ -1,0 +1,21 @@
+{
+  "name": "totp-vault",
+  "version": "0.1.0",
+  "description": "RFC 6238 two-factor codes: an encrypted command-line authenticator and server-side verification",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test --experimental-test-coverage --test-coverage-include='src/**' --test-coverage-lines=90 --test-coverage-branches=80 --test-coverage-functions=90",
+    "check": "npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1"
+  }
+}
