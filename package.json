@@ -6,6 +6,9 @@
   "private": true,
   "license": "MIT",
   "exports": "./src/index.js",
+  "bin": {
+    "totp-vault": "bin/cli.js"
+  },
   "engines": {
     "node": ">=22"
   },
